@@ -45,7 +45,7 @@ We're excited to share our dataset and code with the community!
 <div align="center">
   <img src="framework-geoeval.pdf" alt="GeoEval-framework" width="90%">
   <br>
-  <em>🔺 Framework Overview of GeoLoom &nbsp;</em>
+  <em>🔺 Framework Overview of GeoEval &nbsp;</em>
 </div>
 
 
