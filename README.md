@@ -5,7 +5,6 @@
 ## *GeoEval: Towards Reliable Text-to-Geometric Diagram Generation via Geometric Evaluation and Feedback Optimization*
 
 <p align="center">
-  <!-- 📄 Paper: to be added once the GeoEval arXiv link is available (the previous link 2512.08180 points to GeoLoom) -->
   <a href="#-citation">📚 Citation</a>
 </p>
 
